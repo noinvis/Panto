@@ -1,0 +1,94 @@
+{
+    "header": {
+        "links": {
+            "furniture": "Mebel",
+            "shop": "Do‘kon",
+            "aboutus": "Biz haqimizda",
+            "contact": "Aloqa"
+        }
+    },
+    "hero": {
+        "title": "Interyeringizni yanada minimalistik va zamonaviy qiling",
+        "desc": "Xonangizni Panto yordamida yanada minimalistik va zamonaviy tarzda, oson va tezkor qilib o‘zgartiring",
+        "input": "Mebel qidirish"
+    },
+    "choose": {
+        "main": "Nega bizni tanlashadi",
+        "more": "Batafsil", 
+        "col1": {
+            "head": "Hashamatli qulayliklar",
+            "desc": "Bizdan ish joyini ijaraga olishingizning afzalligi shundaki, siz qulay xizmat va barcha zarur qulayliklarga ega bo‘lasiz."
+        },
+        "col2": {
+            "head": "Arzon narx",
+            "desc": "Siz yuqori sifatli ish joyini arzon narxda olishingiz va faqat bizda mavjud barcha qulayliklardan bahramand bo‘lishingiz mumkin."
+        },
+        "col3": {
+            "head": "Keng tanlov",
+            "desc": "Biz ko‘plab noyob ish joyi variantlarini taqdim etamiz, shunda siz o‘zingizga yoqqanini tanlashingiz mumkin."
+        }
+    },
+    "products": "Mahsulotlar",
+    "experiences": {
+        "head": "Tajriba",
+        "title": "Biz sizga eng yaxshi tajribani taqdim etamiz",
+        "desc": "Natija haqida tashvishlanmang, chunki barcha interyerlar o‘z sohasining mutaxassislari tomonidan nafis va hashamatli uslubda hamda yuqori sifatli materiallardan yaratilgan.",
+        "more": "Batafsil"
+    },
+    "testimonials": {
+        "head": "Sharhlar",
+        "title": "Mijozlarimiz fikrlari",
+        "users": {
+            "upin": {
+                "name": "Bang Upin",
+                "role": "Savdogar",
+                "about": "Katta rahmat, endi xonam ancha hashamatli bo‘ldi va qimmatbaho ko‘rinadi"
+            },
+            "sukijan": {
+                "name": "Ibuq Sukyan",
+                "role": "Uy bekasi",
+                "about": "Rahmat Panto, endi men o‘zimni kvartirada yashayotgandek his qilyapman"
+            },
+            "ina": {
+                "name": "Mpok Ina",
+                "role": "Xususiy xodim",
+                "about": "Mening uncha katta bo‘lmagan byudjetim uchun juda hamyonbop"
+            }
+        }
+    },
+    "footer": {
+        "main": "Panto",
+        "desc": "Bizdan ish joyini ijaraga olishingizning afzalligi shundaki, siz qulay xizmat va barcha zarur qulayliklarga ega bo‘lasiz.",
+        "col2": {
+            "head": "Xizmatlar",
+            "links": {
+                "li1": "Email-marketing",
+                "li2": "Kampaniyalar",
+                "li3": "Brending" 
+            }
+        },
+        "col3": {
+            "head": "Mebel",
+            "links": {
+                "li1": "Karavotlar",
+                "li2": "Stullar",
+                "li3": "Barchasi" 
+            }
+        },
+        "col4": {
+            "head": "Bizni kuzating",
+            "links": {
+                "li1": "Facebook",
+                "li2": "Twitter",
+                "li3": "Instagram" 
+            }
+        },
+        "ending": {
+            "copyright": "Mualliflik huquqi © 2025",
+            "end": {
+                "terms": "Shartlar va qoidalar",
+                "privacy": "Maxfiylik siyosati"
+            }
+        }
+    }
+}

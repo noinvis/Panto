@@ -1,0 +1,95 @@
+{
+  "header": {
+    "links": {
+      "furniture": "Furniture",
+      "shop": "Shop",
+      "aboutus": "About Us",
+      "contact": "Contact"
+    }
+  },
+  "hero": {
+    "title": "Make Your Interior More Minimalistic & Modern Life",
+    "desc": "Turn your room with panto into a lot more minimalist and modern with ease and speed",
+    "input": "Search furniture"
+  },
+  "choose": {
+    "main": "Why Choosing Us",
+    "more": "More info",
+    "col1": {
+      "head": "Luxury Facilities",
+      "desc": "The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities."
+    },
+    "col2": {
+      "head": "Affordable Price",
+      "desc": "You can get a workspace of the highst quality at an affordable price and still enjoy the facilities that are oly here."
+    },
+    "col3": {
+      "head": "Many Choises",
+      "desc": "We provide many unique work space choices so that you can choose the workspace to your liking."
+    }
+  },
+  "products": "Products",
+  "experiences": {
+    "head": "Experiences",
+    "title": "We Provide You The Best Experience",
+    "desc": "You don't have to worry about the result because all of these interiors are made by people who are professionals in their fields with an elegant and lucurious style and with premium quality materials",
+    "more": "More info"
+  },
+  "testimonials": {
+    "head": "Testimonials",
+    "title": "Our Client Reviews",
+    "users": {
+      "upin": {
+        "name": "Bang Upin",
+        "role": "Street Vendor",
+        "about": "Thank you so much, now my room looks more luxurious and expensive."
+      },
+      "sukijan": {
+        "name": "Mrs. Sukijan",
+        "role": "Housewife",
+        "about": "Thanks to Panto, now I feel like I'm living in a luxurious apartment."
+      },
+      "ina": {
+        "name": "Ms. Ina",
+        "role": "Private Employee",
+        "about": "Very affordable for my budget which isn’t that big."
+      }
+    }
+  },
+
+  "footer": {
+    "main": "Panto",
+    "desc": "The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.",
+    "col2": {
+      "head": "Services",
+      "links": {
+        "li1": "Email Marketing",
+        "li2": "Campaigns",
+        "li3": "Branding"
+      }
+    },
+    "col3": {
+      "head": "Furniture",
+      "links": {
+        "li1": "Beds",
+        "li2": "Chair",
+        "li3": "All"
+      }
+    },
+    "col4": {
+      "head": "Follow Us",
+      "links": {
+        "li1": "Facebook",
+        "li2": "Twitter",
+        "li3": "Instagram"
+      }
+    },
+    "ending": {
+      "copyright": "Copyright © 2025",
+      "end": {
+        "terms": "Terms & Conditions",
+        "privacy": "Privacy Policy"
+      }
+    }
+  }
+}
